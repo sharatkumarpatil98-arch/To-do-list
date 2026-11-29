@@ -19,5 +19,5 @@ A simple To-Do List application built using Python.
 - If-Else Conditions
 
 ## Author
-Sharatkumar
+Sharatkumar patil 
 
